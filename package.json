@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@holmok/create-bhrr",
+  "version": "0.1.1",
+  "description": "Scaffold a new Bun + Hono + React Router 7 SSR site from the bhrr template",
+  "type": "module",
+  "license": "MIT",
+  "author": "Chris Holmok",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/holmok/create-bhrr.git"
+  },
+  "homepage": "https://github.com/holmok/bhrr#readme",
+  "bugs": {
+    "url": "https://github.com/holmok/bhrr/issues"
+  },
+  "keywords": [
+    "bun",
+    "hono",
+    "react-router",
+    "ssr",
+    "template",
+    "create"
+  ],
+  "bin": {
+    "create-bhrr": "./bin/cli.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "bun": ">=1.3.0",
+    "node": ">=20"
+  }
+}
